@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tipos de Motores — Guia Visual Completo</title>
+    <meta name="description" content="Explore os principais tipos de motores: combustão interna, elétricos, híbridos, turbo e mais." />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <canvas id="bgCanvas"></canvas>
+
+    <nav id="navbar">
+        <div class="nav-inner">
+            <a href="#hero" class="nav-logo"><span class="logo-icon">⚙</span> Central Engine</a>
+            <ul class="nav-links">
+                <li><a href="#tipos">Tipos</a></li>
+                <li><a href="#turbo">Turbo</a></li>
+                <li><a href="#eletricos">Elétricos</a></li>
+                <li><a href="#hibridos">Híbridos</a></li>
+                <li><a href="#componentes">Componentes</a></li>
+                <li><a href="#tempos">4 Tempos</a></li>
+                <li><a href="#comparativo">Comparativo</a></li>
+                <li><a href="#curiosidades">Curiosidades</a></li>
+            </ul>
+            <button id="hamburger" class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="hero">
+        <div class="hero-bg-engine"></div>
+        <div class="hero-lines"></div>
+        <div class="hero-content">
+            <div class="hero-badge"><span class="dot-red"></span> Engenharia em movimento</div>
+            <h1 class="hero-title">O universo dos <span class="gradient-text">motores</span> em um só lugar.</h1>
+            <p class="hero-sub">Dos clássicos motores a combustão aos elétricos silenciosos e híbridos inteligentes — descubra como cada tecnologia transforma energia em movimento.</p>
+            <div class="hero-buttons">
+                <a href="#tipos" class="btn-primary">Explorar tipos →</a>
+                <a href="#comparativo" class="btn-ghost">Ver comparativo</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat"><span class="stat-num" data-target="8">0</span><span class="stat-label">Tipos principais</span></div>
+                <div class="stat-sep"></div>
+                <div class="stat"><span class="stat-num" data-target="200">0</span><span class="stat-suffix">+</span><span class="stat-label">Anos de evolução</span></div>
+                <div class="stat-sep"></div>
+                <div class="stat"><span class="stat-num" data-target="95">0</span><span class="stat-suffix">%</span><span class="stat-label">Eficiência elétrica</span></div>
+            </div>
+        </div>
+        <div class="scroll-hint">Role para explorar
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- TIPOS -->
+    <section id="tipos" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-eyebrow gradient-eyebrow">01 — Panorama</span>
+                <h2 class="section-title">Tipos de <span class="gradient-text">motores</span></h2>
+                <p class="section-desc">Cada motor nasce de uma necessidade: potência bruta, eficiência, silêncio ou torque imediato.</p>
+            </div>
+            <div class="motors-grid">
+                <article class="motor-card featured">
+                    <div class="card-img-wrap"><img class="comp-img" src="assets/motor-gasolina.jpg" alt="Motor a Gasolina" loading="lazy">
+                        <div class="card-overlay"></div><span class="card-badge">Clássico</span></div>
+                    <div class="card-body">
+                        <div class="card-icon">⛽</div>
+                        <h3>Motor a Gasolina</h3>
+                        <p>Ciclo Otto, ignição por vela. O mais comum em veículos leves há mais de um século.</p>
+                        <div class="card-tags"><span>Otto</span><span>Ignição</span><span>Popular</span></div><a href="#tempos" class="card-link">Saiba mais →</a></div>
+                </article>
+                <article class="motor-card">
+                    <div class="card-img-wrap"><img class="comp-img" src="assets/motor-diesel.jpg" alt="Motor a Diesel" loading="lazy">
+                        <div class="card-overlay"></div><span class="card-badge">Torque</span></div>
+                    <div class="card-body">
+                        <div class="card-icon">🛢</div>
+                        <h3>Motor a Diesel</h3>
+                        <p>Ignição por compressão. Muito torque em baixa rotação — ideal para carga pesada.</p>
+                        <div class="card-tags"><span>Compressão</span><span>Torque</span><span>Rendimento</span></div><a href="#comparativo" class="card-link">Saiba mais →</a></div>
+                </article>
+                <article class="motor-card">
+                    <div class="card-img-wrap"><img class="comp-img" src="assets/motor-turbo.jpg" alt="Turbocomprimido" loading="lazy">
+                        <div class="card-overlay"></div><span class="card-badge">Boost</span></div>
+                    <div class="card-body">
+                        <div class="card-icon">🌀</div>
+                        <h3>Turbocomprimido</h3>
+                        <p>Ar forçado pelo turbo dobra a eficiência sem aumentar o tamanho do motor.</p>
+                        <div class="card-tags"><span>Turbo</span><span>Boost</span><span>Downsizing</span></div><a href="#turbo" class="card-link">Saiba mais →</a></div>
+                </article>
+                <article class="motor-card">
+                    <div class="card-img-wrap"><img class="comp-img" src="assets/motor-eletrico.jpg" alt="Motor Elétrico" loading="lazy">
+                        <div class="card-overlay"></div><span class="card-badge">Zero emissão</span></div>
+                    <div class="card-body">
+                        <div class="card-icon">⚡</div>
+                        <h3>Motor Elétrico</h3>
+                        <p>Eficiência de até 95%, torque total desde o repouso. O futuro da mobilidade.</p>
+                        <div class="card-tags"><span>EV</span><span>Silencioso</span><span>Instantâneo</span></div><a href="#eletricos" class="card-link">Saiba mais →</a></div>
+                </article>
+                <article class="motor-card">
+                    <div class="card-img-wrap"><img class="comp-img" src="assets/motor-hibrido.jpg" alt="Motor Híbrido" loading="lazy">
+                        <div class="card-overlay"></div><span class="card-badge">Combo</span></div>
+                    <div class="card-body">
+                        <div class="card-icon">🔋</div>
+                        <h3>Motor Híbrido</h3>
+                        <p>Une o melhor da combustão com a agilidade elétrica, reduzindo consumo.</p>
+                        <div class="card-tags"><span>HEV</span><span>PHEV</span><span>Econômico</span></div><a href="#hibridos" class="card-link">Saiba mais →</a></div>
+                </article>
+                <article class="motor-card">
+                    <div class="card-img-wrap"><img class="comp-img" src="assets/motor-rotativo.jpg" alt="Motor Rotativo" loading="lazy">
+                        <div class="card-overlay"></div><span class="card-badge">Raro</span></div>
+                    <div class="card-body">
+                        <div class="card-icon">◎</div>
+                        <h3>Motor Rotativo (Wankel)</h3>
+                        <p>Rotor triangular no lugar de pistões. Compacto, leve e girável até altíssimas rpm.</p>
+                        <div class="card-tags"><span>Wankel</span><span>Compacto</span><span>Único</span></div><a href="#curiosidades" class="card-link">Saiba mais →</a></div>
+                </article>
+                <article class="motor-card">
+                    <div class="card-img-wrap"><img class="comp-img" src="assets/motor-hidrogenio.jpg" alt="Motor a Hidrogênio" loading="lazy">
+                        <div class="card-overlay"></div><span class="card-badge">Futuro</span></div>
+                    <div class="card-body">
+                        <div class="card-icon">💧</div>
+                        <h3>Motor a Hidrogênio</h3>
+                        <p>Célula de combustível ou combustão de H₂. Emite apenas vapor d'água.</p>
+                        <div class="card-tags"><span>H₂</span><span>Fuel Cell</span><span>Limpo</span></div><a href="#comparativo" class="card-link">Saiba mais →</a></div>
+                </article>
+                <article class="motor-card">
+                    <div class="card-img-wrap"><img class="comp-img" src="assets/motor-jato.jpg" alt="Motor a Jato" loading="lazy">
+                        <div class="card-overlay"></div><span class="card-badge">Aviação</span></div>
+                    <div class="card-body">
+                        <div class="card-icon">✈</div>
+                        <h3>Motor a Jato</h3>
+                        <p>Turbinas que expulsam gases em alta velocidade para gerar empuxo.</p>
+                        <div class="card-tags"><span>Turbina</span><span>Empuxo</span><span>Aviação</span></div><a href="#curiosidades" class="card-link">Saiba mais →</a></div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- TURBO -->
+    <section id="turbo" class="section alt-section detail-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-eyebrow gradient-eyebrow">02 — Sobrealimentação</span>
+                <h2 class="section-title"><span class="gradient-text">Turbo</span> — mais ar, mais potência</h2>
+                <p class="section-desc">O turbocompressor usa os gases de escape para forçar ar extra no motor, aumentando a potência sem aumentar o deslocamento.</p>
+            </div>
+            <div class="detail-grid">
+                <div class="detail-image"><img src="assets/detail-turbo.jpg" alt="Turbocompressor" loading="lazy"><span class="image-caption">Turbocompressor de dupla espiral</span></div>
+                <div class="detail-text">
+                    <h3 class="detail-desc red-title">Como funciona</h3>
+                    <div class="flow-step"><span class="flow-num">1</span>
+                        <div><strong>Gases de escape</strong> giram a turbina até 200.000 rpm.</div>
+                    </div>
+                    <div class="flow-arrow">↓</div>
+                    <div class="flow-step"><span class="flow-num">2</span>
+                        <div><strong>Compressor</strong> comprime ar fresco na admissão.</div>
+                    </div>
+                    <div class="flow-arrow">↓</div>
+                    <div class="flow-step"><span class="flow-num">3</span>
+                        <div><strong>Intercooler</strong> resfria o ar para maior densidade.</div>
+                    </div>
+                    <div class="flow-arrow">↓</div>
+                    <div class="flow-step"><span class="flow-num">4</span>
+                        <div><strong>Combustão</strong> mais eficiente = até 40% mais potência.</div>
+                    </div>
+                    <div class="pros-cons">
+                        <div class="pros">
+                            <h4>Prós</h4>
+                            <ul>
+                                <li>Mais potência sem aumentar cilindrada</li>
+                                <li>Melhor eficiência em altas rotações</li>
+                                <li>Reduz emissões relativas</li>
+                            </ul>
+                        </div>
+                        <div class="cons">
+                            <h4>Contras</h4>
+                            <ul>
+                                <li>Turbo lag em baixa rotação</li>
+                                <li>Maior complexidade e custo</li>
+                                <li>Requer manutenção rigorosa</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="spec-item"><span class="spec-label">Ganho médio de potência</span><span class="spec-val accent-red">+30% a +50%</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ELÉTRICOS -->
+    <section id="eletricos" class="section detail-section reverse">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-eyebrow gradient-eyebrow">03 — Eletrificação</span>
+                <h2 class="section-title">Motores <span class="gradient-text-blue">Elétricos</span></h2>
+                <p class="section-desc">Torque instantâneo, zero emissões diretas e uma nova era da mobilidade movida por elétrons.</p>
+            </div>
+            <div class="detail-grid">
+                <div class="detail-text">
+                    <h3 class="detail-desc green-title">Simplicidade brutal</h3>
+                    <p>Um motor elétrico tem cerca de <strong>20 peças móveis</strong>, contra mais de 2.000 em um motor a combustão.</p>
+                    <div class="electric-stats">
+                        <div class="e-stat"><span>Eficiência</span>
+                            <div class="e-bar">
+                                <div class="bar-cell blue" style="width:95%"></div>
+                            </div><strong>95%</strong></div>
+                        <div class="e-stat"><span>Torque a 0 rpm</span>
+                            <div class="e-bar">
+                                <div class="bar-cell blue" style="width:100%"></div>
+                            </div><strong>100%</strong></div>
+                        <div class="e-stat"><span>Ruído</span>
+                            <div class="e-bar">
+                                <div class="bar-cell blue" style="width:10%"></div>
+                            </div><strong>Baixo</strong></div>
+                        <div class="e-stat"><span>Manutenção</span>
+                            <div class="e-bar">
+                                <div class="bar-cell blue" style="width:20%"></div>
+                            </div><strong>Mínima</strong></div>
+                    </div>
+                    <p class="highlight-fact">⚡ Um motor elétrico entrega <span class="accent-blue">100% do torque</span> a partir de zero rotação.</p>
+                </div>
+                <div class="detail-image electric-glow"><img src="assets/detail-eletrico.jpg" alt="Motor elétrico" loading="lazy"><span class="image-caption">Rotor de motor síncrono de ímãs permanentes</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HÍBRIDOS -->
+    <section id="hibridos" class="section alt-section detail-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-eyebrow gradient-eyebrow">04 — O melhor dos dois mundos</span>
+                <h2 class="section-title">Motores <span class="gradient-text">Híbridos</span></h2>
+                <p class="section-desc">Combinam combustão e eletricidade, alternando ou somando forças conforme a demanda.</p>
+            </div>
+            <div class="hybrid-diagram">
+                <div class="hybrid-side red-side">
+                    <h4>Motor a Combustão</h4>
+                    <p>Autonomia e potência em altas velocidades</p>
+                </div>
+                <div class="hybrid-center">
+                    <div>+</div><span>ECU</span></div>
+                <div class="hybrid-side blue-side">
+                    <h4>Motor Elétrico</h4>
+                    <p>Torque imediato e eficiência urbana</p>
+                </div>
+            </div>
+            <div class="detail-grid" style="margin-top:3rem">
+                <div class="detail-image"><img src="assets/detail-hibrido.jpg" alt="Sistema híbrido" loading="lazy"></div>
+                <div class="detail-text">
+                    <h3 class="detail-desc">Tipos de híbridos</h3>
+                    <div class="spec-item"><span class="spec-label">Mild Hybrid</span><span class="spec-val">Auxílio elétrico leve</span></div>
+                    <div class="spec-item"><span class="spec-label">Full Hybrid</span><span class="spec-val">Roda só em elétrico</span></div>
+                    <div class="spec-item"><span class="spec-label">Plug-in Hybrid</span><span class="spec-val">Bateria recarregável</span></div>
+                    <div class="spec-item"><span class="spec-label">Range Extender</span><span class="spec-val">Combustão gera energia</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMPONENTES -->
+    <section id="componentes" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-eyebrow gradient-eyebrow">05 — Anatomia</span>
+                <h2 class="section-title"><span class="gradient-text">Componentes</span> essenciais</h2>
+                <p class="section-desc">As peças que trabalham em perfeita sincronia dentro de um motor a combustão.</p>
+            </div>
+            <div class="components-grid">
+                <div class="comp-card">
+                    <div class="card-icon">🔩</div>
+                    <h4>Bloco do motor</h4>
+                    <p>Estrutura principal que abriga os cilindros.</p>
+                </div>
+                <div class="comp-card">
+                    <div class="card-icon">⚙</div>
+                    <h4>Virabrequim</h4>
+                    <p>Converte o movimento linear dos pistões em rotativo.</p>
+                </div>
+                <div class="comp-card">
+                    <div class="card-icon">🎯</div>
+                    <h4>Pistão</h4>
+                    <p>Sobe e desce dentro do cilindro comprimindo a mistura.</p>
+                </div>
+                <div class="comp-card">
+                    <div class="card-icon">🔧</div>
+                    <h4>Biela</h4>
+                    <p>Liga o pistão ao virabrequim, transmitindo força.</p>
+                </div>
+                <div class="comp-card">
+                    <div class="card-icon">🌬</div>
+                    <h4>Válvulas</h4>
+                    <p>Controlam a entrada de ar/combustível e a saída de gases.</p>
+                </div>
+                <div class="comp-card">
+                    <div class="card-icon">🕯</div>
+                    <h4>Vela de ignição</h4>
+                    <p>Gera a faísca que inflama a mistura ar-combustível.</p>
+                </div>
+                <div class="comp-card">
+                    <div class="card-icon">🛢</div>
+                    <h4>Cárter</h4>
+                    <p>Reserva o óleo que lubrifica todas as peças móveis.</p>
+                </div>
+                <div class="comp-card">
+                    <div class="card-icon">🌀</div>
+                    <h4>Comando de válvulas</h4>
+                    <p>Sincroniza a abertura das válvulas com o ciclo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4 TEMPOS -->
+    <section id="tempos" class="section alt-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-eyebrow gradient-eyebrow">06 — Ciclo Otto</span>
+                <h2 class="section-title">Ciclo de <span class="gradient-text">4 Tempos</span></h2>
+                <p class="section-desc">O bailado mecânico que se repete milhares de vezes por minuto.</p>
+            </div>
+            <div class="components-grid">
+                <div class="tempo-card">
+                    <div class="flow-num">1</div>
+                    <h4>Admissão</h4>
+                    <p>Válvula abre, pistão desce e aspira mistura ar-combustível.</p>
+                </div>
+                <div class="tempo-card">
+                    <div class="flow-num">2</div>
+                    <h4>Compressão</h4>
+                    <p>Válvulas fecham, pistão sobe e comprime a mistura.</p>
+                </div>
+                <div class="tempo-card">
+                    <div class="flow-num">3</div>
+                    <h4>Explosão</h4>
+                    <p>Vela solta a faísca, a mistura queima e empurra o pistão.</p>
+                </div>
+                <div class="tempo-card">
+                    <div class="flow-num">4</div>
+                    <h4>Escape</h4>
+                    <p>Válvula de escape abre e o pistão expulsa os gases queimados.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMPARATIVO -->
+    <section id="comparativo" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-eyebrow gradient-eyebrow">07 — Lado a lado</span>
+                <h2 class="section-title"><span class="gradient-text">Comparativo</span> técnico</h2>
+                <p class="section-desc">Como cada tecnologia se compara nos pontos-chave.</p>
+            </div>
+            <div style="overflow-x:auto">
+                <table class="compare-table">
+                    <thead>
+                        <tr>
+                            <th>Critério</th>
+                            <th>Combustão</th>
+                            <th>Elétrico</th>
+                            <th>Híbrido</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Eficiência</td>
+                            <td>25–35%</td>
+                            <td class="accent-blue">85–95%</td>
+                            <td>40–50%</td>
+                        </tr>
+                        <tr>
+                            <td>Torque inicial</td>
+                            <td>Baixo</td>
+                            <td class="accent-blue">Máximo</td>
+                            <td>Alto</td>
+                        </tr>
+                        <tr>
+                            <td>Autonomia</td>
+                            <td class="accent-red">Alta</td>
+                            <td>Média</td>
+                            <td class="accent-red">Alta</td>
+                        </tr>
+                        <tr>
+                            <td>Emissões diretas</td>
+                            <td>Altas</td>
+                            <td class="accent-blue">Zero</td>
+                            <td>Baixas</td>
+                        </tr>
+                        <tr>
+                            <td>Manutenção</td>
+                            <td>Alta</td>
+                            <td class="accent-blue">Mínima</td>
+                            <td>Alta</td>
+                        </tr>
+                        <tr>
+                            <td>Custo inicial</td>
+                            <td class="accent-red">Baixo</td>
+                            <td>Alto</td>
+                            <td>Médio</td>
+                        </tr>
+                        <tr>
+                            <td>Ruído</td>
+                            <td>Alto</td>
+                            <td class="accent-blue">Muito baixo</td>
+                            <td>Médio</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- CURIOSIDADES -->
+    <section id="curiosidades" class="section alt-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-eyebrow gradient-eyebrow">08 — Você sabia?</span>
+                <h2 class="section-title"><span class="gradient-text">Curiosidades</span> dos motores</h2>
+            </div>
+            <div class="facts-grid">
+                <div class="fact-card">
+                    <div class="fact-icon">🏁</div>
+                    <h4>16.000 rpm</h4>
+                    <p>Motores de Fórmula 1 chegam a girar a essa velocidade.</p>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-icon">⚡</div>
+                    <h4>0,1 segundo</h4>
+                    <p>Tempo de resposta de torque de um motor elétrico.</p>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-icon">🌍</div>
+                    <h4>1 bilhão</h4>
+                    <p>Número aproximado de motores a combustão no mundo.</p>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-icon">🔬</div>
+                    <h4>1876</h4>
+                    <p>Ano em que Nikolaus Otto patenteou o ciclo de 4 tempos.</p>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-icon">💨</div>
+                    <h4>2.500°C</h4>
+                    <p>Temperatura dentro da câmara de combustão no auge.</p>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-icon">🔋</div>
+                    <h4>20 peças</h4>
+                    <p>Um motor elétrico tem cerca de 20 partes móveis.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <div>
+                    <div class="footer-logo"><span class="logo-icon">⚙</span> MOTORES</div>
+                    <p class="footer-tagline">A engenharia por trás de tudo que se move.</p>
+                </div>
+                <ul class="footer-links">
+                    <li><a href="#tipos">Tipos</a></li>
+                    <li><a href="#turbo">Turbo</a></li>
+                    <li><a href="#eletricos">Elétricos</a></li>
+                    <li><a href="#hibridos">Híbridos</a></li>
+                    <li><a href="#comparativo">Comparativo</a></li>
+                </ul>
+            </div>
+            <div class="footer-bottom">© 2026 MOTORES · Guia visual sobre tipos de motores.</div>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+
+</html>
